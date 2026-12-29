@@ -47,7 +47,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abasid448/abasid448/output/activity-dark.svg">
   <img src="https://raw.githubusercontent.com/abasid448/abasid448/output/activity-light.svg" width="100%" align="top" alt="My GitHub activity over the last year: contributions, active days, best streak, a weekly graph and a daily calendar.">
 </picture>
-<a href="https://www.linkedin.com/in/abdul-bazzi"><picture>
+<a href="https://www.linkedin.com/in/abdul-basid-"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/linkedin-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
