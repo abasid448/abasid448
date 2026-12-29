@@ -51,13 +51,19 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/linkedin-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
-  <img src="assets/linkedin-light.svg" width="100%" align="top" alt="LinkedIn: abdul-bazzi">
+  <img src="assets/linkedin-light.svg" width="100%" align="top" alt="LinkedIn: abdul-basid-">
 </picture></a>
 <a href="https://www.instagram.com/abdul_bazzi/"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/instagram-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/instagram-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/instagram-dark.svg">
   <img src="assets/instagram-light.svg" width="100%" align="top" alt="Instagram: abdul_bazzi">
+</picture></a>
+<a href="https://www.facebook.com/abdubazzi"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/facebook-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/facebook-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/facebook-dark.svg">
+  <img src="assets/facebook-light.svg" width="100%" align="top" alt="Facebook: abdubazzi">
 </picture></a>
 <a href="https://abasid448.github.io/portfolio/"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portfolio-narrow-dark.svg">
